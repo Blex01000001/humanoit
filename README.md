@@ -25,7 +25,7 @@ It would mean a lot to me!
 
 ### [☕ Buy me a coffee](https://humanoit.dev/donate)
 
-[Run locally](#run-locally) · [简体中文](docs/zh-CN.md) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CONTRIBUTING.md)
+[Run locally](#run-locally) · [Deutsch](docs/de.md) · [简体中文](docs/zh-CN.md) · [Türkçe](docs/tr.md) · [Bahasa Indonesia](docs/id.md) · [First character](#your-first-character) · [Editor guide](docs/editor.md) · [Export](#save-and-export) · [Contribute](CONTRIBUTING.md)
 
 </div>
 
@@ -111,6 +111,7 @@ Save the editable project first. Then choose **Export** in the top bar.
 | Surface model | An OBJ of the posed geometry |
 | Measurements | A CSV of targets, fitted values and slider bounds |
 | Viewport image | A PNG from the current camera |
+| Character sheet | A PNG with the front, three-quarter, left and back views at one scale |
 
 See the [editor guide](docs/editor.md) for shortcuts, cloth previews, texture maps and rig setup. Check the [terms for the assets you use](LICENSES.md) before sharing a project or export.
 
